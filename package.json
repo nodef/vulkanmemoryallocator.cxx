@@ -1,0 +1,22 @@
+{
+  "name": "vulkanmemoryallocator.cxx",
+  "version": "3.4.0",
+  "description": "Easy to integrate Vulkan memory allocation library; GPUOpen Libraries & SDKs (2017).",
+  "keywords": [
+    "c",
+    "library",
+    "vulkan",
+    "vma",
+    "vulkan memory allocator"
+  ],
+  "homepage": "https://github.com/nodef/vulkanmemoryallocator.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/vulkanmemoryallocator.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/vulkanmemoryallocator.cxx.git"
+  },
+  "license": "MIT",
+  "main": "vulkanmemoryallocator.h"
+}
